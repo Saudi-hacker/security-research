@@ -3,9 +3,11 @@
 > **Vulnerability Discovery · Penetration Testing · Responsible Disclosure**
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hall_of_Fame-TU_Delft_2026-gold?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hall_of_Fame-WHO_2026-008DC9?style=for-the-badge&logo=world-health-organization&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hall_of_Fame-TU_Delft_2026-00A6D6?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hall_of_Fame-WUR_2026-3C763D?style=for-the-badge&logo=academia&logoColor=white" />
+  <img src="https://img.shields.io/badge/Tuwaiq_CTF_2026-Top_19-purple?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Black_Hat-MEA_Attendee-red?style=for-the-badge&logo=blackhat&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bug_Bounty-Active-FF6B6B?style=for-the-badge&logo=hackerone&logoColor=white" />
 </p>
 
 ---
@@ -16,15 +18,25 @@ This repository documents my journey in **cybersecurity research**, **ethical ha
 
 ---
 
-## Hall of Fame
+## Halls of Fame & Responsible Disclosures
 
-### TU Delft University (Netherlands) — 2026
+### 1. World Health Organization (WHO) — 2026
+> **Global System Vulnerability Disclosed**  
+Successfully discovered and responsibly reported security vulnerabilities in digital systems under the **World Health Organization (WHO)**. Recognized on their official Hall of Fame / Responsible Disclosure acknowledgements for protecting public health infrastructure.
 
-> **Vulnerability Discovered & Responsibly Disclosed**
+---
 
-Successfully identified and reported a security vulnerability in the systems of **Delft University of Technology** (TU Delft), one of Europe's leading technical universities. The finding was validated and my name was added to their **Hall of Fame** for responsible disclosure.
+### 2. Delft University of Technology (TU Delft, Netherlands) — 2026
+> **Academic Infrastructure Vulnerability Disclosed**  
+Successfully identified and reported a security vulnerability in the systems of **Delft University of Technology** (TU Delft), one of Europe's leading technical universities. The finding was validated and officially inscribed into their **Responsible Disclosure Hall of Fame**.
 
-[View Hall of Fame](https://www.tudelft.nl/)
+[TU Delft Responsible Disclosure](https://www.tudelft.nl/)
+
+---
+
+### 3. Wageningen University & Research (WUR, Netherlands) — 2026
+> **Institutional Security Vulnerability Disclosed**  
+Identified and reported security vulnerabilities affecting **Wageningen University & Research** digital assets in the Netherlands. Confirmed and acknowledged on their official Hall of Fame for coordinated ethical disclosure.
 
 ---
 
